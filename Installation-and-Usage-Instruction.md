@@ -27,7 +27,4 @@
 14. Navigate to the DashBoard to see and edit your user information.
 
 15. To stop using the extension, go back to the Extension windows and confirm Remove.  
-
-14. If you want to 
-
-13. 
+ 
