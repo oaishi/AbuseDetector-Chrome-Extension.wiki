@@ -11,6 +11,7 @@
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-25-58.jpg)
 
 5. Step 4 will lead you to a Registration Page to register your account.
+![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/registration.PNG)
 
 6. If you do not find the Extension Icon in your Extensions Pad, Pin it like below.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-26-03.jpg)
