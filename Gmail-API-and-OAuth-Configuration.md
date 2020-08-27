@@ -16,6 +16,7 @@
 
 6. To get the ID of your Chrome Extension, go to the Extension tab and copy and paste it.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-24-48.jpg)
+![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-27-22.jpg)
 
 7. Copy the Client ID and paste it into Manifest.json file [in line 38](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/manifest.json#L38).
 
