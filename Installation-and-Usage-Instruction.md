@@ -33,7 +33,7 @@
 12. Give permission to Abuse Detector Chrome Extension.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-26-31.jpg)
 
-13. Navigate to the ... tab, and you will see a list of mails that are marked as Abusive and take steps such as Ask For Help (forward the message to a friend, unmark or mark the mail as abusive. 
+13. Navigate to the right tab, and you will see a list of mails that are marked as Abusive and take steps such as Ask For Help (forward the message to a friend, unmark or mark the mail as abusive.)
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-26-36.jpg)
 
 14. Navigate to the DashBoard to see and edit your user information.
