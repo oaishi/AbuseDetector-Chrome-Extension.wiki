@@ -27,7 +27,7 @@
 10. Select the Gmail account you want to monitor.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-26-17.jpg)
 
-11. The next window will see the following app is not authorized. Do not worry, this is because our extension is not published yet. Click Advanced and proceed to our extension.
+11. The next window will tell that the following app is not authorized. Do not worry, this is because our extension is not published yet. Click Advanced and proceed to our extension.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-23-38.jpg)
 
 12. Give permission to Abuse Detector Chrome Extension.
