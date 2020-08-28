@@ -1,19 +1,19 @@
-1. Open your Chrome Browser and go to [Extension Tab](chrome://extensions/) and Turn to Developers mode.
+1. Open your **Chrome Browser** and go to [Extension Tab]_(chrome://extensions/_) and Turn on **Developers mode**.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/develiper_mode.PNG)
 
-2. Use _Load Unpacked_ button and select the folder where your extension files are located.
+2. Use _**Load Unpacked**_ button and select the folder where your extension files are located.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-25-44.jpg)
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-25-49.jpg)
 
-3. The extension will be loaded and redirected to the Welcome Page.
+3. The extension will be loaded and redirected to the **Welcome Page**.
 
-4. Click the link in the last tab of the Welcome Page.
+4. Click **the link** in the last tab of the Welcome Page.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-25-58.jpg)
 
-5. Step 4 will lead you to a Registration Page to register your account.
+5. Step 4 will lead you to a **Registration Page** to register your account.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/registration.PNG)
 
-6. If you do not find the Extension Icon in your Extensions Pad, Pin it like below.
+6. If you do not find the **Extension Icon** in your Extensions Pad, Pin it like below.
 ![](https://github.com/oaishi/AbuseDetector-Chrome-Extension/blob/master/images/wiki/photo_2020-08-28_00-26-03.jpg)
 
 7. Open the popup window from the icon and log in.
